@@ -1,0 +1,365 @@
+2026-06-29 17:51:22,507 - decor.py - INFO - Calling sync function 'main' with args: () and kwargs: {}
+2026-06-29 17:51:23,004 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/getMe "HTTP/1.1 200 OK"
+2026-06-29 17:51:23,038 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/deleteWebhook "HTTP/1.1 200 OK"
+2026-06-29 17:51:23,042 - _application.py - INFO - Application started
+2026-06-29 17:51:27,233 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/getUpdates "HTTP/1.1 409 Conflict"
+2026-06-29 17:51:27,235 - _application.py - ERROR - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-06-29 17:51:28,681 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/getUpdates "HTTP/1.1 200 OK"
+2026-06-29 17:51:28,684 - decor.py - INFO - Calling async function 'start' with args: (Update(message=Message(channel_chat_created=False, chat=Chat(first_name='Marko', id=6001014063, type=<ChatType.PRIVATE>, username='MarkoChen290706'), date=datetime.datetime(2026, 6, 29, 15, 51, 28, tzinfo=datetime.timezone.utc), delete_chat_photo=False, entities=(MessageEntity(length=6, offset=0, type=<MessageEntityType.BOT_COMMAND>),), from_user=User(first_name='Marko', id=6001014063, is_bot=False, language_code='en', username='MarkoChen290706'), group_chat_created=False, message_id=61, supergroup_chat_created=False, text='/start'), update_id=164035851), <telegram.ext._callbackcontext.CallbackContext object at 0x000001B695EC6970>) and kwargs: {}
+2026-06-29 17:51:28,894 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/sendMessage "HTTP/1.1 200 OK"
+2026-06-29 17:51:32,842 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/getUpdates "HTTP/1.1 409 Conflict"
+2026-06-29 17:51:32,844 - _application.py - ERROR - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await sel2026-06-29 17:51:33,892 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/getUpdates "HTTP/1.1 409 Conflict"
+2026-06-29 17:51:33,895 - _application.py - ERROR - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    up2026-06-29 17:51:35,689 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/getUpdates "HTTP/1.1 200 OK"
+2026-06-29 17:51:35,691 - decor.py - INFO - Calling async function 'buton_handler' with args: (Update(message=Message(channel_chat_created=False, chat=Chat(first_name='Marko', id=6001014063, type=<ChatType.PRIVATE>, username='MarkoChen290706'), date=datetime.datetime(2026, 6, 29, 15, 51, 35, tzinfo=datetime.timezone.utc), delete_chat_photo=False, from_user=User(first_name='Marko', id=6001014063, is_bot=False, language_code='en', username='MarkoChen290706'), group_chat_created=False, message_id=63, supergroup_chat_created=False, text='📰 Football News'), update_id=164035852), <telegram.ext._callbackcontext.CallbackContext object at 0x000001B695EC6820>) and kwargs: {}
+2026-06-29 17:51:35,691 - decor.py - INFO - Calling async function 'news' with args: (Update(message=Message(channel_chat_created=False, chat=Chat(first_name='Marko', id=6001014063, type=<ChatType.PRIVATE>, username='MarkoChen290706'), date=datetime.datetime(2026, 6, 29, 15, 51, 35, tzinfo=datetime.timezone.utc), delete_chat_photo=False, from_user=User(first_name='Marko', id=6001014063, is_bot=False, language_code='en', username='MarkoChen290706'), group_chat_created=False, message_id=63, supergroup_chat_created=False, text='📰 Football News'), update_id=164035852), <telegram.ext._callbackcontext.CallbackContext object at 0x000001B695EC6820>) and kwargs: {}
+2026-06-29 17:51:35,874 -2026-06-29 17:51:38,795 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/getUpd2026-06-29 17:51:39,191 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/getUpdates "HTTP/1.1 409 Conflict"
+2026-06-29 17:51:39,193 - _application.py - ERROR - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+ 2026-06-29 17:51:40,242 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/getUpdates "HTTP/1.1 409 Conflict"
+2026-06-29 17:51:40,245 - _application.py - ERROR - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_u2026-06-29 17:51:44,290 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/getUpdates "HTTP/1.1 409 Conflict"
+2026-06-29 17:51:44,292 - _application.py - ERROR - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-06-29 17:51:49,930 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/getUpdates "HTTP/1.1 409 Conflict"
+2026-06-29 17:51:49,932 - _application.py - ERROR - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-06-29 17:51:56,293 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/getUpdates "HTTP/1.1 409 Conflict"
+2026-06-29 17:51:56,294 - _application.py - ERROR - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+ chat=Chat(first_name='Marko', id=6001014063, type=<ChatType.PRIVATE>, username='MarkoChen290706'), date=datetime.datetime(2026, 6, 29, 15, 51, 47, tzinfo=datetime.timezone.utc), delete_chat_photo=False, from_user=User(first_name='Marko', id=6001014063, is_bot=False, language_code='en', username='MarkoChen290706'), group_chat_created=False, message_id=71, supergroup_chat_created=False, text='⚽ Upcoming Matches'), update_id=164035856), <telegram.ext._callbackcontext.CallbackContext object at 0x000001F87A402350>) and kwargs: {}
+2026-06-29 17:51:47,240 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/sendMessage "HTTP/1.1 200 OK"
+2026-06-29 17:51:49,971 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/getUpdates "HTTP/1.1 200 OK"
+2026-06-29 17:51:49,973 - decor.py - INFO - Calling async function 'buton_handler' with args: (Update(message=Message(channel_chat_created=False, chat=Chat(first_name='Marko', id=6001014063, type=<ChatType.PRIVATE>, username='MarkoChen290706'), date=datetime.datetime(2026, 6, 29, 15, 51, 49, tzinfo=datetime.timezone.utc), delete_chat_photo=False, from_user=User(first_name='Marko', id=6001014063, is_bot=False, language_code='en', username='MarkoChen290706'), group_chat_created=False, message_id=73, supergroup_chat_created=False, text='📰 Football News'), update_id=164035857), <telegram.ext._callbackcontext.CallbackContext object at 0x000001F87A2025F0>) and kwargs: {}
+2026-06-29 17:51:49,973 - decor.py - INFO - Calling async function 'news' with args: (Update(message=Message(channel_chat_created=False, chat=Chat(first_name='Marko', id=6001014063, type=<ChatType.PRIVATE>, username='MarkoChen290706'), date=datetime.datetime(2026, 6, 29, 15, 51, 49, tzinfo=datetime.timezone.utc), delete_chat_photo=False, from_user=User(first_name='Marko', id=6001014063, is_bot=False, language_code='en', username='MarkoChen290706'), group_chat_created=False, message_id=73, supergroup_chat_created=False, text='📰 Football News'), update_id=164035857), <telegram.ext._callbackcontext.CallbackContext object at 0x000001F87A2025F0>) and kwargs: {}
+2026-06-29 17:51:50,155 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/sendMessage "HTTP/1.1 200 OK"
+2026-06-29 17:51:52,236 - _client.py - INFO - HTTP Request: POST https://api.telegram.org/bot8782846182:AAEix9x9lTwo_eH--xqxcLdVFFQtaXF6VZA/getUpdates "HTTP/1.1 409 Conflict"
+2026-06-29 17:51:52,237 - _application.py - ERROR - No error handlers are registered, logging exception.
+Traceback (most recent call last):
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 161, in network_retry_loop
+    await do_action()
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_utils\networkloop.py", line 154, in do_action
+    action_cb_task.result()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_updater.py", line 340, in polling_action_cb
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 680, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\_bot.py", line 4767, in get_updates
+    await self._post(
+    ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    ),
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\_bot.py", line 712, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\ext\_extbot.py", line 378, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\_bot.py", line 741, in _do_post
+    result = await request.post(
+             ^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "D:\Petro\Python\2026_06_28_Python_Football_bot\.venv\Lib\site-packages\telegram\request\_baserequest.py", line 375, in _request_wrapper
+    raise exception
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running

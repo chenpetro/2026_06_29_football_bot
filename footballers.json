@@ -1,0 +1,37 @@
+[
+    {
+        "name": "Lionel Messi",
+        "country": "Argentina",
+        "club": "Inter Miami",
+        "position": "Forward",
+        "number": 10
+    },
+    {
+        "name": "Cristiano Ronaldo",
+        "country": "Portugal",
+        "club": "Al Nassr",
+        "position": "Forward",
+        "number": 7
+    },
+    {
+        "name": "Kylian Mbappe",
+        "country": "France",
+        "club": "Real Madrid",
+        "position": "Forward",
+        "number": 9
+    },
+    {
+        "name": "Erling Haaland",
+        "country": "Norway",
+        "club": "Manchester City",
+        "position": "Striker",
+        "number": 9
+    },
+    {
+        "name": "Kevin De Bruyne",
+        "country": "Belgium",
+        "club": "Manchester City",
+        "position": "Midfielder",
+        "number": 17
+    }
+]
