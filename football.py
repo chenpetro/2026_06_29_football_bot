@@ -4,7 +4,7 @@ from pathlib import Path
 
 from aiogram import Dispatcher, html
 
-from keyboards import create_menu_keyboard
+from keyboards import create_menu_keyboard, pagination_keyboard
 
 # Add parent directory to path to import states
 sys.path.insert(0, str(Path(__file__).parent.parent))
@@ -27,7 +27,7 @@ logger = logging.getLogger(__name__)
 
 import sys
 from os import getenv
-from telegram.ext import Application, CommandHandler, MessageHandler, filters, ContextTypes
+from telegram.ext import Application, CommandHandler, MessageHandler, CallbackQueryHandler, filters, ContextTypes
 from telegram import Message, ReplyKeyboardMarkup, Update
 from commands import *
 from config import TOKEN
@@ -42,6 +42,44 @@ script_dir = Path(__file__).parent
 
 with open(script_dir / "footballers.json", "r", encoding="utf-8") as file:
     footballers = json.load(file)
+
+NEWS_ITEMS = [
+    "Transfer window updates and match previews.",
+    "Manchester City confirms contract talks with key midfielder.",
+    "Arsenal reports positive injury recovery for first-team defender.",
+    "Barcelona unveils new tactical setup ahead of derby clash.",
+    "Real Madrid announces squad rotation plan for packed schedule.",
+    "Bayern Munich extends unbeaten run in domestic competition.",
+    "Liverpool youngster earns first senior team call-up.",
+    "Juventus secures late winner in dramatic away fixture.",
+    "PSG manager praises team's defensive discipline in recent win.",
+    "Inter Milan prepares for top-of-the-table showdown this weekend.",
+    "AC Milan confirms return date for injured team captain.",
+    "Chelsea focuses on set-piece improvements in training camp.",
+    "Tottenham scouts shortlist new striker options for next season.",
+    "Borussia Dortmund talent attracts interest from European clubs.",
+    "Atletico Madrid posts strong home form statistics this month.",
+    "Napoli continues title push with important clean-sheet victory.",
+    "Ajax academy graduate signs long-term professional contract.",
+    "Porto targets midfield reinforcements before transfer deadline.",
+    "Benfica coach highlights pressing intensity after latest match.",
+    "Roma confirms pre-match fitness tests for two starters.",
+    "Sevilla announces youth prospects for upcoming cup tie."
+]
+NEWS_PAGE_SIZE = 10
+
+
+def build_news_page(page: int) -> tuple[str, int, int]:
+    total_pages = (len(NEWS_ITEMS) + NEWS_PAGE_SIZE - 1) // NEWS_PAGE_SIZE
+    page = max(1, min(page, total_pages))
+
+    start = (page - 1) * NEWS_PAGE_SIZE
+    end = start + NEWS_PAGE_SIZE
+    page_items = NEWS_ITEMS[start:end]
+
+    lines = [f"{start + i + 1}. {item}" for i, item in enumerate(page_items)]
+    text = "Latest football news:\n" + "\n".join(lines)
+    return text, total_pages, page
 
 for player in footballers:
     print(player["name"])
@@ -95,9 +133,36 @@ async def standings(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 @async_log_function_call
 async def news(update: Update, context: ContextTypes.DEFAULT_TYPE):
+    text, total_pages, page = build_news_page(1)
     await update.message.reply_text(
-        "Latest football news:\n"
-        "Transfer window updates and match previews."
+        text,
+        reply_markup=pagination_keyboard(page, total_pages)
+    )
+
+
+@async_log_function_call
+async def news_pagination_callback(update: Update, context: ContextTypes.DEFAULT_TYPE):
+    query = update.callback_query
+    if query is None:
+        return
+
+    await query.answer()
+    data = query.data or ""
+
+    if data == "noop":
+        return
+
+    if not data.startswith("page:"):
+        return
+
+    page_str = data.split(":", 1)[1]
+    if not page_str.isdigit():
+        return
+
+    text, total_pages, page = build_news_page(int(page_str))
+    await query.edit_message_text(
+        text=text,
+        reply_markup=pagination_keyboard(page, total_pages)
     )
 
 
@@ -141,6 +206,7 @@ def main():
     app.add_handler(CommandHandler("standings", standings))
     app.add_handler(CommandHandler("news", news))
     app.add_handler(CommandHandler("favorite_teams", buton_handler))
+    app.add_handler(CallbackQueryHandler(news_pagination_callback, pattern=r"^(page:\d+|noop)$"))
 
     app.add_handler(
     MessageHandler(filters.TEXT & ~filters.COMMAND, buton_handler)
