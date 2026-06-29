@@ -34,4 +34,53 @@
         "position": "Midfielder",
         "number": 17
     }
+    {
+        "name": "Neymar Jr.",
+        "country": "Brazil",
+        "club": "Al-Hilal",
+        "position": "Forward",
+        "number": 10
+    },
+    {
+        "name": "Mohamed Salah",
+        "country": "Egypt",
+        "club": "Liverpool",
+        "position": "Forward",
+        "number": 11
+    },
+    {
+        "name": "Virgil van Dijk",
+        "country": "Netherlands",
+        "club": "Liverpool",
+        "position": "Defender",
+        "number": 4
+    },
+    {
+        "name": "Luka Modric",
+        "country": "Croatia",
+        "club": "Real Madrid",
+        "position": "Midfielder",
+        "number": 10
+    },
+    {
+        "name": "Robert Lewandowski",
+        "country": "Poland",
+        "club": "Barcelona",
+        "position": "Striker",
+        "number": 9
+    },
+    {
+        "name": "Sadio Mane",
+        "country": "Senegal",
+        "club": "Al Nassr",
+        "position": "Forward",
+        "number": 10
+    },
+    {
+        "name": "Karim Benzema",
+        "country": "France",
+        "club": "Al-Ittihad",
+        "position": "Striker",
+        "number": 9
+    }
 ]
